@@ -1,0 +1,5 @@
+{
+  "name": "monad-fountain",
+  "private": true,
+  "workspaces": ["contracts", "app"]
+}
